@@ -1,0 +1,11 @@
+body {
+  background: url(assets/bg.avif);
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  font-family: 'Kanit', sans-serif;
+  display: flex;
+  overflow: hidden;
+  align-items: center;
+  flex-direction: column;
+}
